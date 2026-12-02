@@ -35,21 +35,19 @@ body {
   overflow-x: hidden;
 }
 
-html[lang="my"] {
-  --ff-display: 'Noto Sans Myanmar', 'Cormorant Garamond', serif;
-  --ff-script: 'Noto Sans Myanmar', 'Petit Formal Script', cursive;
-  --ff-body: 'Noto Sans Myanmar', 'Jost', sans-serif;
+#message .msg-title,
+#message .msg-label,
+#message .msg-body,
+#message .msg-signature {
+  font-family: 'Noto Sans Myanmar', sans-serif;
 }
 
-.msg-body,
-.finale-body {
+#message .msg-body {
   line-height: 2;
   letter-spacing: 0;
 }
 
-html[lang="my"] .hero-title,
-html[lang="my"] .msg-title,
-html[lang="my"] .finale-title {
+#message .msg-title {
   line-height: 1.55;
 }
 
