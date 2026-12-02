@@ -35,6 +35,24 @@ body {
   overflow-x: hidden;
 }
 
+html[lang="my"] {
+  --ff-display: 'Noto Sans Myanmar', 'Cormorant Garamond', serif;
+  --ff-script: 'Noto Sans Myanmar', 'Petit Formal Script', cursive;
+  --ff-body: 'Noto Sans Myanmar', 'Jost', sans-serif;
+}
+
+.msg-body,
+.finale-body {
+  line-height: 2;
+  letter-spacing: 0;
+}
+
+html[lang="my"] .hero-title,
+html[lang="my"] .msg-title,
+html[lang="my"] .finale-title {
+  line-height: 1.55;
+}
+
 /* Scrollbar */
 ::-webkit-scrollbar { width: 6px; }
 ::-webkit-scrollbar-track { background: var(--blush); }
